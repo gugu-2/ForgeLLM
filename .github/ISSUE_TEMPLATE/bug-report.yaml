@@ -1,8 +1,8 @@
 name: Bug Report
-description: Report errors related to the book content or code
+description: Report errors related to ForgeLLM or ForgeLM code and documentation
 title: "Description"
 labels: [bug]
-assignees: rasbt
+assignees: [gugu-2]
 body:
   - type: markdown
     attributes:
