@@ -124,3 +124,10 @@ Several folders contain optional deep-dives and architectural extensions for **F
 ## Package Support
 
 The reusable Python package for **ForgeLM** is located in [pkg/llms_from_scratch](pkg/llms_from_scratch/README.md).
+
+---
+
+## Contributing & Security
+
+- See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and Pull Request guidelines.
+- See [SECURITY.md](SECURITY.md) for vulnerability reporting.
