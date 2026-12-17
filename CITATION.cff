@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this book or its accompanying code, please cite it as follows."
-title: "Build A Large Language Model (From Scratch), Published by Manning, ISBN 978-1633437166"
-abstract: "This book provides a comprehensive, step-by-step guide to implementing a ChatGPT-like large language model from scratch in PyTorch."
-date-released: 2024-09-12
+message: "If you use ForgeLLM or ForgeLM in your research or projects, please cite it as follows."
+title: "ForgeLLM: Build & Train ForgeLM From Scratch in PyTorch"
+abstract: "ForgeLLM provides a comprehensive, step-by-step codebase for implementing, pretraining, and finetuning ForgeLM — a GPT-style large language model built from scratch in PyTorch."
+date-released: 2026-12-15
 authors:
-  - family-names: "Raschka"
-    given-names: "Sebastian"
+  - family-names: "Maji"
+    given-names: "Pritam"
 license: "Apache-2.0"
-url: "https://www.manning.com/books/build-a-large-language-model-from-scratch"
-repository-code: "https://github.com/rasbt/LLMs-from-scratch"
+url: "https://github.com/gugu-2/ForgeLLM"
+repository-code: "https://github.com/gugu-2/ForgeLLM"
 keywords:
   - large language models
   - natural language processing
