@@ -1,4 +1,6 @@
 # Copyright (c) Sebastian Raschka under Apache License 2.0 (see LICENSE.txt).
-# Source for "Build a Large Language Model From Scratch"
-#   - https://www.manning.com/books/build-a-large-language-model-from-scratch
-# Code: https://github.com/rasbt/LLMs-from-scratch
+# ForgeLLM / ForgeLM core package
+
+__version__ = "1.0.20"
+__project__ = "ForgeLLM"
+__product__ = "ForgeLM"
