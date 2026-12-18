@@ -24,7 +24,14 @@ uv add --editable . --dev
 
 ## Using the Package
 
-Once installed, you can import **ForgeLM** components from any chapter using:
+Once installed, you can verify the **ForgeLM** package metadata:
+
+```python
+import llms_from_scratch
+print(llms_from_scratch.__project__, llms_from_scratch.__product__, llms_from_scratch.__version__)
+```
+
+And import **ForgeLM** components from any chapter using:
 
 ```python
 from llms_from_scratch.ch02 import GPTDatasetV1, create_dataloader_v1
