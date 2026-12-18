@@ -49,7 +49,7 @@ bonus = [
     "blobfile>=3.0.0",
     "chainlit>=1.2.0",
     "huggingface_hub>=0.34.4",
-    "ipywidgets>=8.1.2",
+    "ipywidgets>=8.1.9",
     "openai>=1.30.3",
     "requests",
     "safetensors>=0.6.2",
