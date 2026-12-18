@@ -36,7 +36,7 @@ jobs:
     steps:
       # Use only GitHub metadata here. This workflow has a write token and must not run PR code.
       - name: Retry the failed PR check after a successful CI retry
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const { owner, repo } = context.repo;
