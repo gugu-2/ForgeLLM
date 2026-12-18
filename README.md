@@ -130,4 +130,6 @@ The reusable Python package for **ForgeLM** is located in [pkg/llms_from_scratch
 ## Contributing & Security
 
 - See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and Pull Request guidelines.
+- See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community standards.
+- See [CHANGELOG.md](CHANGELOG.md) for release notes.
 - See [SECURITY.md](SECURITY.md) for vulnerability reporting.
