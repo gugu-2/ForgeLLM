@@ -12,6 +12,7 @@ In **ForgeLLM**, you'll learn how modern large language models (LLMs) work from 
 > If you're seeking guidance on installing Python and Python packages and setting up your environment, see the [setup/README.md](setup/README.md) guide in the [setup](setup) directory.
 
 - [Troubleshooting Guide](./troubleshooting.md)
+- [Architecture Overview](./ARCHITECTURE.md)
 
 | Module / Chapter Title                                     | Main Code (for Quick Access)                                                                                                    | All Code + Supplementary      |
 |------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
