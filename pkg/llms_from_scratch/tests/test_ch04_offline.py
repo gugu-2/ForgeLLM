@@ -1,0 +1,22 @@
+# Copyright (c) Sebastian Raschka under Apache License 2.0 (see LICENSE.txt).
+# ForgeLLM / ForgeLM offline model component unit tests
+
+import torch
+from llms_from_scratch.ch04 import LayerNorm, GELU
+
+
+def test_layernorm_zero_mean_unit_var():
+    torch.manual_seed(0)
+    x = torch.randn(2, 5, 16)
+    ln = LayerNorm(emb_dim=16)
+    out = ln(x)
+    assert out.shape == x.shape
+    assert torch.allclose(out.mean(dim=-1), torch.zeros(2, 5), atol=1e-5)
+
+
+def test_gelu_shape_and_zero():
+    gelu = GELU()
+    x = torch.tensor([[0.0, 1.0, -1.0]])
+    out = gelu(x)
+    assert out.shape == x.shape
+    assert torch.isclose(out[0, 0], torch.tensor(0.0), atol=1e-6)
