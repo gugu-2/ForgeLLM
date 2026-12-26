@@ -2,7 +2,7 @@
 # ForgeLLM / ForgeLM offline model component unit tests
 
 import torch
-from llms_from_scratch.ch04 import LayerNorm, GELU, FeedForward, TransformerBlock
+from llms_from_scratch.ch04 import LayerNorm, GELU, FeedForward, TransformerBlock, GPTModel
 
 
 def test_layernorm_zero_mean_unit_var():
@@ -44,3 +44,20 @@ def test_transformer_block_shape():
     x = torch.randn(2, 5, 16)
     out = block(x)
     assert out.shape == x.shape
+
+
+def test_gpt_model_forward_shape():
+    torch.manual_seed(0)
+    cfg = {
+        "vocab_size": 32,
+        "context_length": 8,
+        "emb_dim": 16,
+        "n_heads": 2,
+        "n_layers": 2,
+        "drop_rate": 0.0,
+        "qkv_bias": False,
+    }
+    model = GPTModel(cfg)
+    idx = torch.randint(0, 32, (2, 5))
+    logits = model(idx)
+    assert logits.shape == (2, 5, 32)
