@@ -2,7 +2,7 @@
 # ForgeLLM / ForgeLM offline model component unit tests
 
 import torch
-from llms_from_scratch.ch04 import LayerNorm, GELU
+from llms_from_scratch.ch04 import LayerNorm, GELU, FeedForward
 
 
 def test_layernorm_zero_mean_unit_var():
@@ -20,3 +20,12 @@ def test_gelu_shape_and_zero():
     out = gelu(x)
     assert out.shape == x.shape
     assert torch.isclose(out[0, 0], torch.tensor(0.0), atol=1e-6)
+
+
+def test_feedforward_shape():
+    torch.manual_seed(0)
+    cfg = {"emb_dim": 16}
+    ff = FeedForward(cfg)
+    x = torch.randn(2, 5, 16)
+    out = ff(x)
+    assert out.shape == x.shape
