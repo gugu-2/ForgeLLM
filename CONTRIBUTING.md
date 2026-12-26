@@ -16,6 +16,10 @@ Thank you for your interest in contributing to **ForgeLLM** and **ForgeLM**!
    ```bash
    pytest pkg/llms_from_scratch/tests
    ```
+   Or run the offline unit tests directly without network access:
+   ```bash
+   pytest pkg/llms_from_scratch/tests/test_ch03_offline.py pkg/llms_from_scratch/tests/test_ch04_offline.py pkg/llms_from_scratch/tests/test_ch05_offline.py
+   ```
 
 ## Pull Request Guidelines
 
